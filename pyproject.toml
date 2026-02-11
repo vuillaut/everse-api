@@ -1,0 +1,11 @@
+[project]
+name = "everse-api"
+version = "0.1.0"
+description = "Common API for EVERSE"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "networkx>=3.6.1",
+    "requests>=2.32.5",
+]
